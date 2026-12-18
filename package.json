@@ -1,0 +1,26 @@
+{
+  "name": "com.pixelforest.worldgen",
+  "version": "1.0.0",
+  "displayName": "Pixel Forest World Generator",
+  "description": "Seeded procedural 3D world generator for Unity: a 10 km continent with mountains, climate, rivers, 15 biomes, connected forests, towns and points of interest, roads, bridges, trails, foliage and wildlife. Includes a live map preview window, a validation console, manual POI pins and JSON presets. Works with URP and the Built-in pipeline.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "procedural",
+    "procedural generation",
+    "world generation",
+    "terrain",
+    "biomes",
+    "rivers",
+    "roads",
+    "editor tool"
+  ],
+  "author": {
+    "name": "Pixel Forest",
+    "url": "https://github.com/Abhisake/pixelforest-worldgen"
+  },
+  "documentationUrl": "https://github.com/Abhisake/pixelforest-worldgen/blob/main/Documentation~/Manual.md",
+  "changelogUrl": "https://github.com/Abhisake/pixelforest-worldgen/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Abhisake/pixelforest-worldgen/blob/main/LICENSE.md",
+  "dependencies": {}
+}

@@ -1,0 +1,8 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+.vs/
+.idea/
+# release artefacts are attached to GitHub Releases, not committed
+*.tgz

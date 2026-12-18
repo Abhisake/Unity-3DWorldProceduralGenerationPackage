@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.cs text diff=csharp
+*.shader text
+*.meta text
+*.asmdef text
+*.json text
+*.md text
