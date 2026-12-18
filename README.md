@@ -237,4 +237,4 @@ Issues and pull requests are welcome. When reporting a generation problem, pleas
 
 ## License
 
-[MIT](LICENSE.md) © 2026 Pixel Forest
+[MIT](LICENSE.md) © 2026 AbhisakeGoyal
