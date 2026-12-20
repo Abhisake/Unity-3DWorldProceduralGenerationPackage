@@ -1,4 +1,4 @@
-# Pixel Forest World Generator
+# World Generator
 
 **A seeded, procedural 3D world generator for Unity, with a full designer toolkit.**
 
